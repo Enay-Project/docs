@@ -43,7 +43,8 @@
           {
             "group": "Genel",
             "pages": [
-              "Visec/Baslangic"
+              "Visec/Baslangic",
+              "yapay-zeka"
             ]
           },
           {
@@ -96,7 +97,8 @@
             "group": "CVE",
             "pages": [
               "CVE/1",
-              "CVE-2026-92555"
+              "CVE-2026-92555",
+              "cve-2026-130609"
             ]
           }
         ]
